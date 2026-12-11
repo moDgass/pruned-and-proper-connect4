@@ -1,0 +1,3157 @@
+[
+  {
+    "id": "baseline_defense",
+    "game": {
+      "type": "game",
+      "budget_ms": 100,
+      "pair": 0,
+      "swap": false,
+      "opening": [],
+      "seats": {
+        "first": "minimax",
+        "second": "mcts"
+      },
+      "agent_seeds": {
+        "minimax": 13016753641326072935,
+        "mcts": 2772421084065792479
+      },
+      "moves": [
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 100.03579998738132,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 864,
+            "cutoffs": 181,
+            "elapsed_ms": 100.02190002705902,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 2,
+          "elapsed_ms": 100.05959999398328,
+          "search": {
+            "simulations": 939,
+            "nodes_expanded": 940,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 130,
+                "mean_reward": 0.36153846153846153
+              },
+              {
+                "move": 1,
+                "visits": 117,
+                "mean_reward": 0.3418803418803419
+              },
+              {
+                "move": 2,
+                "visits": 213,
+                "mean_reward": 0.431924882629108
+              },
+              {
+                "move": 3,
+                "visits": 124,
+                "mean_reward": 0.3548387096774194
+              },
+              {
+                "move": 4,
+                "visits": 155,
+                "mean_reward": 0.3967741935483871
+              },
+              {
+                "move": 5,
+                "visits": 134,
+                "mean_reward": 0.3656716417910448
+              },
+              {
+                "move": 6,
+                "visits": 66,
+                "mean_reward": 0.22727272727272727
+              }
+            ],
+            "elapsed_ms": 100.04400002071634,
+            "selected_move": 2,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 100.05259999888949,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 974,
+            "cutoffs": 193,
+            "elapsed_ms": 100.04029999254271,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 2,
+          "elapsed_ms": 100.04670001217164,
+          "search": {
+            "simulations": 971,
+            "nodes_expanded": 972,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 44,
+                "mean_reward": 0.09090909090909091
+              },
+              {
+                "move": 1,
+                "visits": 117,
+                "mean_reward": 0.3076923076923077
+              },
+              {
+                "move": 2,
+                "visits": 221,
+                "mean_reward": 0.40271493212669685
+              },
+              {
+                "move": 3,
+                "visits": 221,
+                "mean_reward": 0.40271493212669685
+              },
+              {
+                "move": 4,
+                "visits": 100,
+                "mean_reward": 0.28
+              },
+              {
+                "move": 5,
+                "visits": 120,
+                "mean_reward": 0.3125
+              },
+              {
+                "move": 6,
+                "visits": 148,
+                "mean_reward": 0.34459459459459457
+              }
+            ],
+            "elapsed_ms": 100.03349999897182,
+            "selected_move": 2,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 100.13670002808794,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 1014,
+            "cutoffs": 184,
+            "elapsed_ms": 100.12640000786632,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 3,
+          "elapsed_ms": 100.04049999406561,
+          "search": {
+            "simulations": 1358,
+            "nodes_expanded": 1147,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 119,
+                "mean_reward": 0.18487394957983194
+              },
+              {
+                "move": 1,
+                "visits": 68,
+                "mean_reward": 0.07352941176470588
+              },
+              {
+                "move": 2,
+                "visits": 171,
+                "mean_reward": 0.24269005847953215
+              },
+              {
+                "move": 3,
+                "visits": 637,
+                "mean_reward": 0.38618524332810045
+              },
+              {
+                "move": 4,
+                "visits": 138,
+                "mean_reward": 0.21014492753623187
+              },
+              {
+                "move": 5,
+                "visits": 87,
+                "mean_reward": 0.12643678160919541
+              },
+              {
+                "move": 6,
+                "visits": 138,
+                "mean_reward": 0.21014492753623187
+              }
+            ],
+            "elapsed_ms": 100.02959999837913,
+            "selected_move": 3,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 2,
+          "elapsed_ms": 100.07519999635406,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 987,
+            "cutoffs": 200,
+            "elapsed_ms": 100.06549998070113,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 6,
+          "elapsed_ms": 100.0415000016801,
+          "search": {
+            "simulations": 1049,
+            "nodes_expanded": 1050,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 65,
+                "mean_reward": 0.13076923076923078
+              },
+              {
+                "move": 1,
+                "visits": 112,
+                "mean_reward": 0.24107142857142858
+              },
+              {
+                "move": 2,
+                "visits": 183,
+                "mean_reward": 0.31693989071038253
+              },
+              {
+                "move": 3,
+                "visits": 149,
+                "mean_reward": 0.28859060402684567
+              },
+              {
+                "move": 4,
+                "visits": 150,
+                "mean_reward": 0.29
+              },
+              {
+                "move": 5,
+                "visits": 157,
+                "mean_reward": 0.2961783439490446
+              },
+              {
+                "move": 6,
+                "visits": 233,
+                "mean_reward": 0.3497854077253219
+              }
+            ],
+            "elapsed_ms": 100.02939999685623,
+            "selected_move": 6,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 4,
+          "elapsed_ms": 100.10909999255091,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 932,
+            "cutoffs": 145,
+            "elapsed_ms": 100.10000001057051,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 2,
+          "elapsed_ms": 100.04160000244156,
+          "search": {
+            "simulations": 1115,
+            "nodes_expanded": 1116,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 70,
+                "mean_reward": 0.18571428571428572
+              },
+              {
+                "move": 1,
+                "visits": 70,
+                "mean_reward": 0.18571428571428572
+              },
+              {
+                "move": 2,
+                "visits": 286,
+                "mean_reward": 0.4160839160839161
+              },
+              {
+                "move": 3,
+                "visits": 181,
+                "mean_reward": 0.356353591160221
+              },
+              {
+                "move": 4,
+                "visits": 197,
+                "mean_reward": 0.3680203045685279
+              },
+              {
+                "move": 5,
+                "visits": 75,
+                "mean_reward": 0.2
+              },
+              {
+                "move": 6,
+                "visits": 236,
+                "mean_reward": 0.3919491525423729
+              }
+            ],
+            "elapsed_ms": 100.03109998069704,
+            "selected_move": 2,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 100.19170001032762,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 986,
+            "cutoffs": 213,
+            "elapsed_ms": 100.17819999484345,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 6,
+          "elapsed_ms": 100.04260001005605,
+          "search": {
+            "simulations": 1259,
+            "nodes_expanded": 1260,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 156,
+                "mean_reward": 0.3141025641025641
+              },
+              {
+                "move": 1,
+                "visits": 193,
+                "mean_reward": 0.344559585492228
+              },
+              {
+                "move": 2,
+                "visits": 146,
+                "mean_reward": 0.3013698630136986
+              },
+              {
+                "move": 3,
+                "visits": 171,
+                "mean_reward": 0.32748538011695905
+              },
+              {
+                "move": 4,
+                "visits": 150,
+                "mean_reward": 0.30666666666666664
+              },
+              {
+                "move": 5,
+                "visits": 185,
+                "mean_reward": 0.33783783783783783
+              },
+              {
+                "move": 6,
+                "visits": 258,
+                "mean_reward": 0.38372093023255816
+              }
+            ],
+            "elapsed_ms": 100.02979999990202,
+            "selected_move": 6,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 2,
+          "elapsed_ms": 100.19279998959973,
+          "search": {
+            "completed_depth": 3,
+            "nodes": 621,
+            "cutoffs": 78,
+            "elapsed_ms": 100.18290000152774,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 0,
+          "elapsed_ms": 100.05339997587726,
+          "search": {
+            "simulations": 997,
+            "nodes_expanded": 983,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 231,
+                "mean_reward": 0.4675324675324675
+              },
+              {
+                "move": 1,
+                "visits": 120,
+                "mean_reward": 0.375
+              },
+              {
+                "move": 2,
+                "visits": 109,
+                "mean_reward": 0.3577981651376147
+              },
+              {
+                "move": 3,
+                "visits": 83,
+                "mean_reward": 0.30120481927710846
+              },
+              {
+                "move": 4,
+                "visits": 137,
+                "mean_reward": 0.39416058394160586
+              },
+              {
+                "move": 5,
+                "visits": 149,
+                "mean_reward": 0.412751677852349
+              },
+              {
+                "move": 6,
+                "visits": 168,
+                "mean_reward": 0.4255952380952381
+              }
+            ],
+            "elapsed_ms": 100.0396000163164,
+            "selected_move": 0,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 100.08879998349585,
+          "search": {
+            "completed_depth": 3,
+            "nodes": 615,
+            "cutoffs": 91,
+            "elapsed_ms": 100.07780001615174,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 6,
+          "elapsed_ms": 100.08240002207458,
+          "search": {
+            "simulations": 972,
+            "nodes_expanded": 945,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 186,
+                "mean_reward": 0.4274193548387097
+              },
+              {
+                "move": 1,
+                "visits": 91,
+                "mean_reward": 0.3076923076923077
+              },
+              {
+                "move": 2,
+                "visits": 134,
+                "mean_reward": 0.3805970149253731
+              },
+              {
+                "move": 4,
+                "visits": 180,
+                "mean_reward": 0.425
+              },
+              {
+                "move": 5,
+                "visits": 180,
+                "mean_reward": 0.4222222222222222
+              },
+              {
+                "move": 6,
+                "visits": 201,
+                "mean_reward": 0.43781094527363185
+              }
+            ],
+            "elapsed_ms": 100.06569998222403,
+            "selected_move": 6,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 6,
+          "elapsed_ms": 100.15650000423193,
+          "search": {
+            "completed_depth": 3,
+            "nodes": 581,
+            "cutoffs": 72,
+            "elapsed_ms": 100.14289998798631,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 0,
+          "elapsed_ms": 100.04199997638352,
+          "search": {
+            "simulations": 988,
+            "nodes_expanded": 989,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 254,
+                "mean_reward": 0.3720472440944882
+              },
+              {
+                "move": 1,
+                "visits": 101,
+                "mean_reward": 0.2376237623762376
+              },
+              {
+                "move": 2,
+                "visits": 176,
+                "mean_reward": 0.32386363636363635
+              },
+              {
+                "move": 4,
+                "visits": 209,
+                "mean_reward": 0.34688995215311
+              },
+              {
+                "move": 5,
+                "visits": 130,
+                "mean_reward": 0.27692307692307694
+              },
+              {
+                "move": 6,
+                "visits": 118,
+                "mean_reward": 0.2627118644067797
+              }
+            ],
+            "elapsed_ms": 100.02850001910701,
+            "selected_move": 0,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 0,
+          "elapsed_ms": 100.02949999761768,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 731,
+            "cutoffs": 141,
+            "elapsed_ms": 100.01840000040829,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 0,
+          "elapsed_ms": 100.04119999939576,
+          "search": {
+            "simulations": 1151,
+            "nodes_expanded": 1149,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 243,
+                "mean_reward": 0.23868312757201646
+              },
+              {
+                "move": 1,
+                "visits": 186,
+                "mean_reward": 0.20430107526881722
+              },
+              {
+                "move": 2,
+                "visits": 163,
+                "mean_reward": 0.18404907975460122
+              },
+              {
+                "move": 4,
+                "visits": 163,
+                "mean_reward": 0.19631901840490798
+              },
+              {
+                "move": 5,
+                "visits": 201,
+                "mean_reward": 0.21393034825870647
+              },
+              {
+                "move": 6,
+                "visits": 195,
+                "mean_reward": 0.21025641025641026
+              }
+            ],
+            "elapsed_ms": 100.02879999228753,
+            "selected_move": 0,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 0,
+          "elapsed_ms": 100.18270000000484,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 678,
+            "cutoffs": 132,
+            "elapsed_ms": 100.17220000736415,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 4,
+          "elapsed_ms": 100.04839999601245,
+          "search": {
+            "simulations": 1195,
+            "nodes_expanded": 1196,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 203,
+                "mean_reward": 0.2315270935960591
+              },
+              {
+                "move": 1,
+                "visits": 164,
+                "mean_reward": 0.20121951219512196
+              },
+              {
+                "move": 2,
+                "visits": 166,
+                "mean_reward": 0.20481927710843373
+              },
+              {
+                "move": 4,
+                "visits": 293,
+                "mean_reward": 0.2764505119453925
+              },
+              {
+                "move": 5,
+                "visits": 208,
+                "mean_reward": 0.2403846153846154
+              },
+              {
+                "move": 6,
+                "visits": 161,
+                "mean_reward": 0.19875776397515527
+              }
+            ],
+            "elapsed_ms": 100.03479997976683,
+            "selected_move": 4,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 4,
+          "elapsed_ms": 100.06569998222403,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 688,
+            "cutoffs": 166,
+            "elapsed_ms": 100.05330000421964,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 4,
+          "elapsed_ms": 100.04269998171367,
+          "search": {
+            "simulations": 1333,
+            "nodes_expanded": 1327,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 167,
+                "mean_reward": 0.0718562874251497
+              },
+              {
+                "move": 1,
+                "visits": 215,
+                "mean_reward": 0.10697674418604651
+              },
+              {
+                "move": 2,
+                "visits": 228,
+                "mean_reward": 0.11403508771929824
+              },
+              {
+                "move": 4,
+                "visits": 276,
+                "mean_reward": 0.13768115942028986
+              },
+              {
+                "move": 5,
+                "visits": 232,
+                "mean_reward": 0.11637931034482758
+              },
+              {
+                "move": 6,
+                "visits": 215,
+                "mean_reward": 0.10697674418604651
+              }
+            ],
+            "elapsed_ms": 100.03070000675507,
+            "selected_move": 4,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 2,
+          "elapsed_ms": 100.10310000507161,
+          "search": {
+            "completed_depth": 4,
+            "nodes": 740,
+            "cutoffs": 175,
+            "elapsed_ms": 100.09209997951984,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 1,
+          "elapsed_ms": 100.04610000760294,
+          "search": {
+            "simulations": 1834,
+            "nodes_expanded": 1771,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 281,
+                "mean_reward": 0.12099644128113879
+              },
+              {
+                "move": 1,
+                "visits": 439,
+                "mean_reward": 0.17084282460136674
+              },
+              {
+                "move": 4,
+                "visits": 298,
+                "mean_reward": 0.12751677852348994
+              },
+              {
+                "move": 5,
+                "visits": 410,
+                "mean_reward": 0.16097560975609757
+              },
+              {
+                "move": 6,
+                "visits": 406,
+                "mean_reward": 0.16009852216748768
+              }
+            ],
+            "elapsed_ms": 100.03400000277907,
+            "selected_move": 1,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 4,
+          "elapsed_ms": 100.25449999375269,
+          "search": {
+            "completed_depth": 6,
+            "nodes": 1156,
+            "cutoffs": 345,
+            "elapsed_ms": 100.2433999965433,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 6,
+          "elapsed_ms": 100.05229999660514,
+          "search": {
+            "simulations": 1949,
+            "nodes_expanded": 1556,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 394,
+                "mean_reward": 0.1446700507614213
+              },
+              {
+                "move": 1,
+                "visits": 319,
+                "mean_reward": 0.12225705329153605
+              },
+              {
+                "move": 4,
+                "visits": 403,
+                "mean_reward": 0.14640198511166252
+              },
+              {
+                "move": 5,
+                "visits": 301,
+                "mean_reward": 0.11627906976744186
+              },
+              {
+                "move": 6,
+                "visits": 532,
+                "mean_reward": 0.17293233082706766
+              }
+            ],
+            "elapsed_ms": 100.03739999956451,
+            "selected_move": 6,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 4,
+          "elapsed_ms": 62.109499995131046,
+          "search": {
+            "completed_depth": 14,
+            "nodes": 1992,
+            "cutoffs": 754,
+            "elapsed_ms": 62.09829999716021,
+            "timed_out": false
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 5,
+          "elapsed_ms": 100.05670000100508,
+          "search": {
+            "simulations": 4370,
+            "nodes_expanded": 957,
+            "max_tree_depth": 10,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 1034,
+                "mean_reward": 0.061895551257253385
+              },
+              {
+                "move": 1,
+                "visits": 985,
+                "mean_reward": 0.05888324873096447
+              },
+              {
+                "move": 5,
+                "visits": 1357,
+                "mean_reward": 0.07811348563006633
+              },
+              {
+                "move": 6,
+                "visits": 994,
+                "mean_reward": 0.059356136820925554
+              }
+            ],
+            "elapsed_ms": 100.04109999863431,
+            "selected_move": 5,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 1,
+          "elapsed_ms": 18.523499980801716,
+          "search": {
+            "completed_depth": 12,
+            "nodes": 551,
+            "cutoffs": 185,
+            "elapsed_ms": 18.510699999751523,
+            "timed_out": false
+          }
+        },
+        {
+          "player": "second",
+          "agent": "mcts",
+          "column": 1,
+          "elapsed_ms": 100.05020000971854,
+          "search": {
+            "simulations": 9850,
+            "nodes_expanded": 206,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 2348,
+                "mean_reward": 0.013202725724020443
+              },
+              {
+                "move": 1,
+                "visits": 2753,
+                "mean_reward": 0.019978205593897565
+              },
+              {
+                "move": 5,
+                "visits": 2383,
+                "mean_reward": 0.013848090642047839
+              },
+              {
+                "move": 6,
+                "visits": 2366,
+                "mean_reward": 0.013524936601859678
+              }
+            ],
+            "elapsed_ms": 100.03400000277907,
+            "selected_move": 1,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "minimax",
+          "column": 1,
+          "elapsed_ms": 1.4799000055063516,
+          "search": {
+            "completed_depth": 10,
+            "nodes": 67,
+            "cutoffs": 27,
+            "elapsed_ms": 1.4717000012751669,
+            "timed_out": false
+          }
+        }
+      ],
+      "winner": "first",
+      "winner_agent": "minimax"
+    }
+  },
+  {
+    "id": "baseline_reversal",
+    "game": {
+      "type": "game",
+      "budget_ms": 500,
+      "pair": 0,
+      "swap": true,
+      "opening": [],
+      "seats": {
+        "first": "mcts",
+        "second": "minimax"
+      },
+      "agent_seeds": {
+        "minimax": 6899288086159814435,
+        "mcts": 7025692351360638074
+      },
+      "moves": [
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 3,
+          "elapsed_ms": 500.06629998097196,
+          "search": {
+            "simulations": 3181,
+            "nodes_expanded": 3182,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 304,
+                "mean_reward": 0.5197368421052632
+              },
+              {
+                "move": 1,
+                "visits": 303,
+                "mean_reward": 0.5198019801980198
+              },
+              {
+                "move": 2,
+                "visits": 424,
+                "mean_reward": 0.5542452830188679
+              },
+              {
+                "move": 3,
+                "visits": 1021,
+                "mean_reward": 0.6253672869735554
+              },
+              {
+                "move": 4,
+                "visits": 564,
+                "mean_reward": 0.5815602836879432
+              },
+              {
+                "move": 5,
+                "visits": 377,
+                "mean_reward": 0.5437665782493368
+              },
+              {
+                "move": 6,
+                "visits": 188,
+                "mean_reward": 0.4574468085106383
+              }
+            ],
+            "elapsed_ms": 500.05370000144467,
+            "selected_move": 3,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 500.0827999901958,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 2971,
+            "cutoffs": 491,
+            "elapsed_ms": 500.0731000036467,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 4,
+          "elapsed_ms": 500.0524999923073,
+          "search": {
+            "simulations": 3523,
+            "nodes_expanded": 3517,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 433,
+                "mean_reward": 0.6143187066974596
+              },
+              {
+                "move": 1,
+                "visits": 310,
+                "mean_reward": 0.5774193548387097
+              },
+              {
+                "move": 2,
+                "visits": 805,
+                "mean_reward": 0.6683229813664596
+              },
+              {
+                "move": 3,
+                "visits": 165,
+                "mean_reward": 0.4909090909090909
+              },
+              {
+                "move": 4,
+                "visits": 1041,
+                "mean_reward": 0.6834774255523535
+              },
+              {
+                "move": 5,
+                "visits": 406,
+                "mean_reward": 0.6083743842364532
+              },
+              {
+                "move": 6,
+                "visits": 363,
+                "mean_reward": 0.5964187327823691
+              }
+            ],
+            "elapsed_ms": 500.03960001049563,
+            "selected_move": 4,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 2,
+          "elapsed_ms": 500.08499997784384,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3314,
+            "cutoffs": 526,
+            "elapsed_ms": 500.06789999315515,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 4,
+          "elapsed_ms": 500.08580001303926,
+          "search": {
+            "simulations": 3784,
+            "nodes_expanded": 3634,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 219,
+                "mean_reward": 0.4383561643835616
+              },
+              {
+                "move": 1,
+                "visits": 346,
+                "mean_reward": 0.4956647398843931
+              },
+              {
+                "move": 2,
+                "visits": 509,
+                "mean_reward": 0.5333988212180747
+              },
+              {
+                "move": 3,
+                "visits": 447,
+                "mean_reward": 0.5268456375838926
+              },
+              {
+                "move": 4,
+                "visits": 933,
+                "mean_reward": 0.5814576634512326
+              },
+              {
+                "move": 5,
+                "visits": 624,
+                "mean_reward": 0.5512820512820513
+              },
+              {
+                "move": 6,
+                "visits": 706,
+                "mean_reward": 0.5616147308781869
+              }
+            ],
+            "elapsed_ms": 500.06660001236014,
+            "selected_move": 4,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 4,
+          "elapsed_ms": 500.0294999917969,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3195,
+            "cutoffs": 483,
+            "elapsed_ms": 500.0177000183612,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 3,
+          "elapsed_ms": 500.047400011681,
+          "search": {
+            "simulations": 4153,
+            "nodes_expanded": 3972,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 315,
+                "mean_reward": 0.41904761904761906
+              },
+              {
+                "move": 1,
+                "visits": 294,
+                "mean_reward": 0.4098639455782313
+              },
+              {
+                "move": 2,
+                "visits": 598,
+                "mean_reward": 0.4816053511705686
+              },
+              {
+                "move": 3,
+                "visits": 893,
+                "mean_reward": 0.5139977603583427
+              },
+              {
+                "move": 4,
+                "visits": 421,
+                "mean_reward": 0.4501187648456057
+              },
+              {
+                "move": 5,
+                "visits": 802,
+                "mean_reward": 0.5049875311720698
+              },
+              {
+                "move": 6,
+                "visits": 830,
+                "mean_reward": 0.5072289156626506
+              }
+            ],
+            "elapsed_ms": 500.03519997699186,
+            "selected_move": 3,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 5,
+          "elapsed_ms": 500.1328999933321,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 2843,
+            "cutoffs": 413,
+            "elapsed_ms": 500.12189999688417,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 3,
+          "elapsed_ms": 500.0485999917146,
+          "search": {
+            "simulations": 4128,
+            "nodes_expanded": 4102,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 241,
+                "mean_reward": 0.3381742738589212
+              },
+              {
+                "move": 1,
+                "visits": 367,
+                "mean_reward": 0.388283378746594
+              },
+              {
+                "move": 2,
+                "visits": 564,
+                "mean_reward": 0.42907801418439717
+              },
+              {
+                "move": 3,
+                "visits": 1679,
+                "mean_reward": 0.5032757593805837
+              },
+              {
+                "move": 4,
+                "visits": 567,
+                "mean_reward": 0.4294532627865961
+              },
+              {
+                "move": 5,
+                "visits": 225,
+                "mean_reward": 0.3288888888888889
+              },
+              {
+                "move": 6,
+                "visits": 485,
+                "mean_reward": 0.4154639175257732
+              }
+            ],
+            "elapsed_ms": 500.03530000685714,
+            "selected_move": 3,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 5,
+          "elapsed_ms": 500.26689999504015,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3237,
+            "cutoffs": 657,
+            "elapsed_ms": 500.253000005614,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 3,
+          "elapsed_ms": 500.0502999755554,
+          "search": {
+            "simulations": 5059,
+            "nodes_expanded": 4609,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 466,
+                "mean_reward": 0.4871244635193133
+              },
+              {
+                "move": 1,
+                "visits": 519,
+                "mean_reward": 0.49903660886319845
+              },
+              {
+                "move": 2,
+                "visits": 518,
+                "mean_reward": 0.4971042471042471
+              },
+              {
+                "move": 3,
+                "visits": 2300,
+                "mean_reward": 0.5926086956521739
+              },
+              {
+                "move": 4,
+                "visits": 838,
+                "mean_reward": 0.535799522673031
+              },
+              {
+                "move": 5,
+                "visits": 99,
+                "mean_reward": 0.26262626262626265
+              },
+              {
+                "move": 6,
+                "visits": 319,
+                "mean_reward": 0.44670846394984326
+              }
+            ],
+            "elapsed_ms": 500.03570000990294,
+            "selected_move": 3,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 3,
+          "elapsed_ms": 500.0694000045769,
+          "search": {
+            "completed_depth": 6,
+            "nodes": 3498,
+            "cutoffs": 675,
+            "elapsed_ms": 500.05949998740107,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 4,
+          "elapsed_ms": 506.78749999497086,
+          "search": {
+            "simulations": 5402,
+            "nodes_expanded": 5155,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 539,
+                "mean_reward": 0.4554730983302412
+              },
+              {
+                "move": 1,
+                "visits": 378,
+                "mean_reward": 0.42063492063492064
+              },
+              {
+                "move": 2,
+                "visits": 1096,
+                "mean_reward": 0.5091240875912408
+              },
+              {
+                "move": 4,
+                "visits": 2909,
+                "mean_reward": 0.557408044001375
+              },
+              {
+                "move": 5,
+                "visits": 118,
+                "mean_reward": 0.25
+              },
+              {
+                "move": 6,
+                "visits": 362,
+                "mean_reward": 0.4157458563535912
+              }
+            ],
+            "elapsed_ms": 506.772099994123,
+            "selected_move": 4,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 4,
+          "elapsed_ms": 500.02710000262596,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3731,
+            "cutoffs": 911,
+            "elapsed_ms": 500.015199999325,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 2,
+          "elapsed_ms": 500.0443000171799,
+          "search": {
+            "simulations": 6396,
+            "nodes_expanded": 5546,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 716,
+                "mean_reward": 0.6061452513966481
+              },
+              {
+                "move": 1,
+                "visits": 643,
+                "mean_reward": 0.6018662519440124
+              },
+              {
+                "move": 2,
+                "visits": 4041,
+                "mean_reward": 0.6975996040584014
+              },
+              {
+                "move": 4,
+                "visits": 292,
+                "mean_reward": 0.5171232876712328
+              },
+              {
+                "move": 5,
+                "visits": 87,
+                "mean_reward": 0.3103448275862069
+              },
+              {
+                "move": 6,
+                "visits": 617,
+                "mean_reward": 0.5940032414910859
+              }
+            ],
+            "elapsed_ms": 500.0309000024572,
+            "selected_move": 2,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 1,
+          "elapsed_ms": 500.02379997749813,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3721,
+            "cutoffs": 796,
+            "elapsed_ms": 500.01370001700707,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 2,
+          "elapsed_ms": 500.04290000651963,
+          "search": {
+            "simulations": 6931,
+            "nodes_expanded": 6328,
+            "max_tree_depth": 7,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 772,
+                "mean_reward": 0.6366580310880829
+              },
+              {
+                "move": 1,
+                "visits": 1762,
+                "mean_reward": 0.6881384790011351
+              },
+              {
+                "move": 2,
+                "visits": 2694,
+                "mean_reward": 0.7102821083890126
+              },
+              {
+                "move": 4,
+                "visits": 830,
+                "mean_reward": 0.6421686746987951
+              },
+              {
+                "move": 5,
+                "visits": 80,
+                "mean_reward": 0.3125
+              },
+              {
+                "move": 6,
+                "visits": 793,
+                "mean_reward": 0.639344262295082
+              }
+            ],
+            "elapsed_ms": 500.03060000017285,
+            "selected_move": 2,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 2,
+          "elapsed_ms": 500.1916000037454,
+          "search": {
+            "completed_depth": 6,
+            "nodes": 3904,
+            "cutoffs": 897,
+            "elapsed_ms": 500.18180001643486,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 1,
+          "elapsed_ms": 500.0763999996707,
+          "search": {
+            "simulations": 7036,
+            "nodes_expanded": 5861,
+            "max_tree_depth": 9,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 1305,
+                "mean_reward": 0.6666666666666666
+              },
+              {
+                "move": 1,
+                "visits": 3621,
+                "mean_reward": 0.7261806130903066
+              },
+              {
+                "move": 2,
+                "visits": 870,
+                "mean_reward": 0.6413793103448275
+              },
+              {
+                "move": 4,
+                "visits": 391,
+                "mean_reward": 0.571611253196931
+              },
+              {
+                "move": 5,
+                "visits": 80,
+                "mean_reward": 0.3125
+              },
+              {
+                "move": 6,
+                "visits": 769,
+                "mean_reward": 0.6319895968790638
+              }
+            ],
+            "elapsed_ms": 500.06089999806136,
+            "selected_move": 1,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 0,
+          "elapsed_ms": 500.18280002404936,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3843,
+            "cutoffs": 770,
+            "elapsed_ms": 500.17350001144223,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 1,
+          "elapsed_ms": 500.0809000048321,
+          "search": {
+            "simulations": 8190,
+            "nodes_expanded": 6303,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 409,
+                "mean_reward": 0.5990220048899756
+              },
+              {
+                "move": 1,
+                "visits": 6576,
+                "mean_reward": 0.7667274939172749
+              },
+              {
+                "move": 2,
+                "visits": 362,
+                "mean_reward": 0.585635359116022
+              },
+              {
+                "move": 4,
+                "visits": 328,
+                "mean_reward": 0.5746951219512195
+              },
+              {
+                "move": 5,
+                "visits": 73,
+                "mean_reward": 0.3150684931506849
+              },
+              {
+                "move": 6,
+                "visits": 442,
+                "mean_reward": 0.6063348416289592
+              }
+            ],
+            "elapsed_ms": 500.0599999912083,
+            "selected_move": 1,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 5,
+          "elapsed_ms": 500.16200001118705,
+          "search": {
+            "completed_depth": 5,
+            "nodes": 3992,
+            "cutoffs": 837,
+            "elapsed_ms": 500.14599997666664,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 5,
+          "elapsed_ms": 504.74460000987165,
+          "search": {
+            "simulations": 9274,
+            "nodes_expanded": 6132,
+            "max_tree_depth": 9,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 56,
+                "mean_reward": 0.375
+              },
+              {
+                "move": 1,
+                "visits": 54,
+                "mean_reward": 0.3611111111111111
+              },
+              {
+                "move": 2,
+                "visits": 56,
+                "mean_reward": 0.375
+              },
+              {
+                "move": 4,
+                "visits": 50,
+                "mean_reward": 0.34
+              },
+              {
+                "move": 5,
+                "visits": 9011,
+                "mean_reward": 0.9086116968150039
+              },
+              {
+                "move": 6,
+                "visits": 47,
+                "mean_reward": 0.3191489361702128
+              }
+            ],
+            "elapsed_ms": 504.72769999760203,
+            "selected_move": 5,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "second",
+          "agent": "minimax",
+          "column": 2,
+          "elapsed_ms": 500.0499000016134,
+          "search": {
+            "completed_depth": 6,
+            "nodes": 4349,
+            "cutoffs": 989,
+            "elapsed_ms": 500.0350000045728,
+            "timed_out": true
+          }
+        },
+        {
+          "player": "first",
+          "agent": "mcts",
+          "column": 5,
+          "elapsed_ms": 500.06089999806136,
+          "search": {
+            "simulations": 29479,
+            "nodes_expanded": 4870,
+            "max_tree_depth": 7,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 1504,
+                "mean_reward": 0.9148936170212766
+              },
+              {
+                "move": 1,
+                "visits": 5622,
+                "mean_reward": 0.9714514407684098
+              },
+              {
+                "move": 2,
+                "visits": 845,
+                "mean_reward": 0.8751479289940829
+              },
+              {
+                "move": 4,
+                "visits": 760,
+                "mean_reward": 0.8671052631578947
+              },
+              {
+                "move": 5,
+                "visits": 20001,
+                "mean_reward": 1.0
+              },
+              {
+                "move": 6,
+                "visits": 747,
+                "mean_reward": 0.8654618473895582
+              }
+            ],
+            "elapsed_ms": 500.04129999433644,
+            "selected_move": 5,
+            "timed_out": true
+          }
+        }
+      ],
+      "winner": "first",
+      "winner_agent": "mcts"
+    }
+  },
+  {
+    "id": "tactical_anomaly",
+    "game": {
+      "type": "game",
+      "budget_ms": 1000,
+      "pair": 6,
+      "swap": true,
+      "opening": [
+        4,
+        1,
+        2,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      "seats": {
+        "first": "tactical",
+        "second": "random"
+      },
+      "agent_seeds": {
+        "random": 2171247108603202454,
+        "tactical": 2386221389291628999
+      },
+      "moves": [
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 1,
+          "elapsed_ms": 1000.0819000415504,
+          "search": {
+            "simulations": 1020,
+            "nodes_expanded": 1020,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 146,
+                "mean_reward": 0.4246575342465753
+              },
+              {
+                "move": 1,
+                "visits": 201,
+                "mean_reward": 0.4701492537313433
+              },
+              {
+                "move": 2,
+                "visits": 173,
+                "mean_reward": 0.4508670520231214
+              },
+              {
+                "move": 3,
+                "visits": 196,
+                "mean_reward": 0.46938775510204084
+              },
+              {
+                "move": 4,
+                "visits": 123,
+                "mean_reward": 0.3983739837398374
+              },
+              {
+                "move": 5,
+                "visits": 96,
+                "mean_reward": 0.3489583333333333
+              },
+              {
+                "move": 6,
+                "visits": 85,
+                "mean_reward": 0.32941176470588235
+              }
+            ],
+            "elapsed_ms": 1000.0606999965385,
+            "selected_move": 1,
+            "timed_out": true
+          },
+          "tactical_calls": 15211,
+          "tactical_ms": 871.6352
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 3,
+          "elapsed_ms": 1000.0547000090592,
+          "search": {
+            "simulations": 8216,
+            "nodes_expanded": 8056,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 503,
+                "mean_reward": 0.4821073558648111
+              },
+              {
+                "move": 1,
+                "visits": 969,
+                "mean_reward": 0.5350877192982456
+              },
+              {
+                "move": 2,
+                "visits": 827,
+                "mean_reward": 0.5235792019347038
+              },
+              {
+                "move": 3,
+                "visits": 3968,
+                "mean_reward": 0.6043346774193549
+              },
+              {
+                "move": 4,
+                "visits": 1067,
+                "mean_reward": 0.5417057169634489
+              },
+              {
+                "move": 5,
+                "visits": 314,
+                "mean_reward": 0.4315286624203822
+              },
+              {
+                "move": 6,
+                "visits": 568,
+                "mean_reward": 0.49295774647887325
+              }
+            ],
+            "elapsed_ms": 1000.0399999553338,
+            "selected_move": 3,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 3,
+          "elapsed_ms": 1000.0571999698877,
+          "search": {
+            "simulations": 1238,
+            "nodes_expanded": 1218,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 71,
+                "mean_reward": 0.2676056338028169
+              },
+              {
+                "move": 1,
+                "visits": 178,
+                "mean_reward": 0.4550561797752809
+              },
+              {
+                "move": 2,
+                "visits": 259,
+                "mean_reward": 0.4826254826254826
+              },
+              {
+                "move": 3,
+                "visits": 338,
+                "mean_reward": 0.5118343195266272
+              },
+              {
+                "move": 4,
+                "visits": 236,
+                "mean_reward": 0.4703389830508475
+              },
+              {
+                "move": 5,
+                "visits": 96,
+                "mean_reward": 0.328125
+              },
+              {
+                "move": 6,
+                "visits": 60,
+                "mean_reward": 0.225
+              }
+            ],
+            "elapsed_ms": 1000.0449000508524,
+            "selected_move": 3,
+            "timed_out": true
+          },
+          "tactical_calls": 15359,
+          "tactical_ms": 861.3045
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 4,
+          "elapsed_ms": 1000.0486000208184,
+          "search": {
+            "simulations": 9636,
+            "nodes_expanded": 9302,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 968,
+                "mean_reward": 0.49586776859504134
+              },
+              {
+                "move": 1,
+                "visits": 1491,
+                "mean_reward": 0.5244802146210596
+              },
+              {
+                "move": 2,
+                "visits": 946,
+                "mean_reward": 0.49471458773784355
+              },
+              {
+                "move": 3,
+                "visits": 1596,
+                "mean_reward": 0.5266290726817042
+              },
+              {
+                "move": 4,
+                "visits": 2806,
+                "mean_reward": 0.5529223093371347
+              },
+              {
+                "move": 5,
+                "visits": 829,
+                "mean_reward": 0.48492159227985526
+              },
+              {
+                "move": 6,
+                "visits": 1000,
+                "mean_reward": 0.498
+              }
+            ],
+            "elapsed_ms": 1000.0352000351995,
+            "selected_move": 4,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 2,
+          "elapsed_ms": 1000.1366999931633,
+          "search": {
+            "simulations": 1089,
+            "nodes_expanded": 1037,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 39,
+                "mean_reward": 0.07692307692307693
+              },
+              {
+                "move": 1,
+                "visits": 50,
+                "mean_reward": 0.15
+              },
+              {
+                "move": 2,
+                "visits": 806,
+                "mean_reward": 0.5496277915632755
+              },
+              {
+                "move": 3,
+                "visits": 61,
+                "mean_reward": 0.19672131147540983
+              },
+              {
+                "move": 4,
+                "visits": 46,
+                "mean_reward": 0.13043478260869565
+              },
+              {
+                "move": 5,
+                "visits": 41,
+                "mean_reward": 0.0975609756097561
+              },
+              {
+                "move": 6,
+                "visits": 46,
+                "mean_reward": 0.13043478260869565
+              }
+            ],
+            "elapsed_ms": 1000.1206999877468,
+            "selected_move": 2,
+            "timed_out": true
+          },
+          "tactical_calls": 9415,
+          "tactical_ms": 880.7345
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 4,
+          "elapsed_ms": 1008.4262000164017,
+          "search": {
+            "simulations": 6953,
+            "nodes_expanded": 6710,
+            "max_tree_depth": 7,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 364,
+                "mean_reward": 0.4010989010989011
+              },
+              {
+                "move": 1,
+                "visits": 393,
+                "mean_reward": 0.4083969465648855
+              },
+              {
+                "move": 2,
+                "visits": 1173,
+                "mean_reward": 0.49872122762148335
+              },
+              {
+                "move": 3,
+                "visits": 408,
+                "mean_reward": 0.41299019607843135
+              },
+              {
+                "move": 4,
+                "visits": 4056,
+                "mean_reward": 0.5574457593688363
+              },
+              {
+                "move": 5,
+                "visits": 260,
+                "mean_reward": 0.3596153846153846
+              },
+              {
+                "move": 6,
+                "visits": 299,
+                "mean_reward": 0.3779264214046823
+              }
+            ],
+            "elapsed_ms": 1008.4100000094622,
+            "selected_move": 4,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 3,
+          "elapsed_ms": 1000.0506000360474,
+          "search": {
+            "simulations": 1479,
+            "nodes_expanded": 1433,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 77,
+                "mean_reward": 0.3051948051948052
+              },
+              {
+                "move": 1,
+                "visits": 206,
+                "mean_reward": 0.47815533980582525
+              },
+              {
+                "move": 2,
+                "visits": 358,
+                "mean_reward": 0.5418994413407822
+              },
+              {
+                "move": 3,
+                "visits": 378,
+                "mean_reward": 0.548941798941799
+              },
+              {
+                "move": 4,
+                "visits": 289,
+                "mean_reward": 0.5190311418685121
+              },
+              {
+                "move": 5,
+                "visits": 90,
+                "mean_reward": 0.3388888888888889
+              },
+              {
+                "move": 6,
+                "visits": 81,
+                "mean_reward": 0.3148148148148148
+              }
+            ],
+            "elapsed_ms": 1000.0375999952666,
+            "selected_move": 3,
+            "timed_out": true
+          },
+          "tactical_calls": 15350,
+          "tactical_ms": 847.3152
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 3,
+          "elapsed_ms": 1000.0494999694638,
+          "search": {
+            "simulations": 8804,
+            "nodes_expanded": 8201,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 783,
+                "mean_reward": 0.47701149425287354
+              },
+              {
+                "move": 1,
+                "visits": 708,
+                "mean_reward": 0.4696327683615819
+              },
+              {
+                "move": 2,
+                "visits": 321,
+                "mean_reward": 0.3909657320872274
+              },
+              {
+                "move": 3,
+                "visits": 3319,
+                "mean_reward": 0.5569448629105153
+              },
+              {
+                "move": 4,
+                "visits": 2912,
+                "mean_reward": 0.5508241758241759
+              },
+              {
+                "move": 5,
+                "visits": 450,
+                "mean_reward": 0.42777777777777776
+              },
+              {
+                "move": 6,
+                "visits": 311,
+                "mean_reward": 0.387459807073955
+              }
+            ],
+            "elapsed_ms": 1000.0380999990739,
+            "selected_move": 3,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 2,
+          "elapsed_ms": 13035.287200007588,
+          "search": {
+            "simulations": 28,
+            "nodes_expanded": 29,
+            "max_tree_depth": 2,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 4,
+                "mean_reward": 0.5
+              },
+              {
+                "move": 1,
+                "visits": 2,
+                "mean_reward": 0.0
+              },
+              {
+                "move": 2,
+                "visits": 8,
+                "mean_reward": 0.8125
+              },
+              {
+                "move": 3,
+                "visits": 5,
+                "mean_reward": 0.5
+              },
+              {
+                "move": 4,
+                "visits": 2,
+                "mean_reward": 0.0
+              },
+              {
+                "move": 5,
+                "visits": 4,
+                "mean_reward": 0.25
+              },
+              {
+                "move": 6,
+                "visits": 3,
+                "mean_reward": 0.0
+              }
+            ],
+            "elapsed_ms": 13035.259299969766,
+            "selected_move": 2,
+            "timed_out": true
+          },
+          "tactical_calls": 379,
+          "tactical_ms": 13032.0894
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 2,
+          "elapsed_ms": 1000.1371999969706,
+          "search": {
+            "simulations": 3665,
+            "nodes_expanded": 3511,
+            "max_tree_depth": 7,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 57,
+                "mean_reward": 0.2807017543859649
+              },
+              {
+                "move": 1,
+                "visits": 61,
+                "mean_reward": 0.29508196721311475
+              },
+              {
+                "move": 2,
+                "visits": 3282,
+                "mean_reward": 0.7480195003046922
+              },
+              {
+                "move": 3,
+                "visits": 62,
+                "mean_reward": 0.29838709677419356
+              },
+              {
+                "move": 4,
+                "visits": 72,
+                "mean_reward": 0.3402777777777778
+              },
+              {
+                "move": 5,
+                "visits": 59,
+                "mean_reward": 0.288135593220339
+              },
+              {
+                "move": 6,
+                "visits": 72,
+                "mean_reward": 0.3333333333333333
+              }
+            ],
+            "elapsed_ms": 1000.0961999758147,
+            "selected_move": 2,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 4,
+          "elapsed_ms": 6508475.427100027,
+          "search": {
+            "simulations": 660,
+            "nodes_expanded": 660,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 55,
+                "mean_reward": 0.24545454545454545
+              },
+              {
+                "move": 1,
+                "visits": 82,
+                "mean_reward": 0.3597560975609756
+              },
+              {
+                "move": 2,
+                "visits": 94,
+                "mean_reward": 0.3617021276595745
+              },
+              {
+                "move": 3,
+                "visits": 90,
+                "mean_reward": 0.35555555555555557
+              },
+              {
+                "move": 4,
+                "visits": 218,
+                "mean_reward": 0.49311926605504586
+              },
+              {
+                "move": 5,
+                "visits": 77,
+                "mean_reward": 0.3246753246753247
+              },
+              {
+                "move": 6,
+                "visits": 44,
+                "mean_reward": 0.19318181818181818
+              }
+            ],
+            "elapsed_ms": 6508475.345499989,
+            "selected_move": 4,
+            "timed_out": true
+          },
+          "tactical_calls": 7994,
+          "tactical_ms": 863.5907
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 2,
+          "elapsed_ms": 1061.1783000058495,
+          "search": {
+            "simulations": 2971,
+            "nodes_expanded": 2971,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 331,
+                "mean_reward": 0.6646525679758308
+              },
+              {
+                "move": 1,
+                "visits": 336,
+                "mean_reward": 0.6666666666666666
+              },
+              {
+                "move": 2,
+                "visits": 958,
+                "mean_reward": 0.7567849686847599
+              },
+              {
+                "move": 3,
+                "visits": 599,
+                "mean_reward": 0.7212020033388982
+              },
+              {
+                "move": 4,
+                "visits": 342,
+                "mean_reward": 0.6681286549707602
+              },
+              {
+                "move": 5,
+                "visits": 108,
+                "mean_reward": 0.5
+              },
+              {
+                "move": 6,
+                "visits": 297,
+                "mean_reward": 0.6531986531986532
+              }
+            ],
+            "elapsed_ms": 1061.157899966929,
+            "selected_move": 2,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 4,
+          "elapsed_ms": 1000.0594999874011,
+          "search": {
+            "simulations": 738,
+            "nodes_expanded": 731,
+            "max_tree_depth": 5,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 42,
+                "mean_reward": 0.16666666666666666
+              },
+              {
+                "move": 1,
+                "visits": 121,
+                "mean_reward": 0.39669421487603307
+              },
+              {
+                "move": 2,
+                "visits": 100,
+                "mean_reward": 0.36
+              },
+              {
+                "move": 3,
+                "visits": 160,
+                "mean_reward": 0.44375
+              },
+              {
+                "move": 4,
+                "visits": 202,
+                "mean_reward": 0.47029702970297027
+              },
+              {
+                "move": 5,
+                "visits": 71,
+                "mean_reward": 0.29577464788732394
+              },
+              {
+                "move": 6,
+                "visits": 42,
+                "mean_reward": 0.16666666666666666
+              }
+            ],
+            "elapsed_ms": 1000.044499989599,
+            "selected_move": 4,
+            "timed_out": true
+          },
+          "tactical_calls": 6211,
+          "tactical_ms": 843.6769
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 3,
+          "elapsed_ms": 1000.0762999989092,
+          "search": {
+            "simulations": 6557,
+            "nodes_expanded": 6074,
+            "max_tree_depth": 9,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 602,
+                "mean_reward": 0.6669435215946844
+              },
+              {
+                "move": 1,
+                "visits": 651,
+                "mean_reward": 0.67357910906298
+              },
+              {
+                "move": 2,
+                "visits": 607,
+                "mean_reward": 0.6680395387149918
+              },
+              {
+                "move": 3,
+                "visits": 2694,
+                "mean_reward": 0.7620638455827765
+              },
+              {
+                "move": 4,
+                "visits": 363,
+                "mean_reward": 0.6184573002754821
+              },
+              {
+                "move": 5,
+                "visits": 355,
+                "mean_reward": 0.6154929577464788
+              },
+              {
+                "move": 6,
+                "visits": 1285,
+                "mean_reward": 0.7214007782101167
+              }
+            ],
+            "elapsed_ms": 1000.05890004104,
+            "selected_move": 3,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 1,
+          "elapsed_ms": 1000.0830999924801,
+          "search": {
+            "simulations": 1957,
+            "nodes_expanded": 1778,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 68,
+                "mean_reward": 0.1323529411764706
+              },
+              {
+                "move": 1,
+                "visits": 1521,
+                "mean_reward": 0.5055884286653517
+              },
+              {
+                "move": 2,
+                "visits": 84,
+                "mean_reward": 0.17857142857142858
+              },
+              {
+                "move": 4,
+                "visits": 89,
+                "mean_reward": 0.19101123595505617
+              },
+              {
+                "move": 5,
+                "visits": 106,
+                "mean_reward": 0.22641509433962265
+              },
+              {
+                "move": 6,
+                "visits": 89,
+                "mean_reward": 0.19101123595505617
+              }
+            ],
+            "elapsed_ms": 1000.064600026235,
+            "selected_move": 1,
+            "timed_out": true
+          },
+          "tactical_calls": 10914,
+          "tactical_ms": 705.2258
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 1,
+          "elapsed_ms": 1000.0931999529712,
+          "search": {
+            "simulations": 7440,
+            "nodes_expanded": 6897,
+            "max_tree_depth": 10,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 371,
+                "mean_reward": 0.5876010781671159
+              },
+              {
+                "move": 1,
+                "visits": 4874,
+                "mean_reward": 0.7479482970865818
+              },
+              {
+                "move": 2,
+                "visits": 1342,
+                "mean_reward": 0.6948584202682563
+              },
+              {
+                "move": 4,
+                "visits": 373,
+                "mean_reward": 0.5898123324396782
+              },
+              {
+                "move": 5,
+                "visits": 201,
+                "mean_reward": 0.5074626865671642
+              },
+              {
+                "move": 6,
+                "visits": 279,
+                "mean_reward": 0.5555555555555556
+              }
+            ],
+            "elapsed_ms": 1000.0538000022061,
+            "selected_move": 1,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 1,
+          "elapsed_ms": 1000.0817999825813,
+          "search": {
+            "simulations": 2545,
+            "nodes_expanded": 2370,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 149,
+                "mean_reward": 0.2348993288590604
+              },
+              {
+                "move": 1,
+                "visits": 636,
+                "mean_reward": 0.4025157232704403
+              },
+              {
+                "move": 2,
+                "visits": 505,
+                "mean_reward": 0.3900990099009901
+              },
+              {
+                "move": 4,
+                "visits": 510,
+                "mean_reward": 0.3843137254901961
+              },
+              {
+                "move": 5,
+                "visits": 489,
+                "mean_reward": 0.3803680981595092
+              },
+              {
+                "move": 6,
+                "visits": 256,
+                "mean_reward": 0.3125
+              }
+            ],
+            "elapsed_ms": 1000.0657999771647,
+            "selected_move": 1,
+            "timed_out": true
+          },
+          "tactical_calls": 11907,
+          "tactical_ms": 742.888
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 6,
+          "elapsed_ms": 458932.14580003405,
+          "search": {
+            "simulations": 4283,
+            "nodes_expanded": 3779,
+            "max_tree_depth": 9,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 268,
+                "mean_reward": 0.5708955223880597
+              },
+              {
+                "move": 2,
+                "visits": 918,
+                "mean_reward": 0.6862745098039216
+              },
+              {
+                "move": 4,
+                "visits": 1000,
+                "mean_reward": 0.692
+              },
+              {
+                "move": 5,
+                "visits": 451,
+                "mean_reward": 0.6286031042128604
+              },
+              {
+                "move": 6,
+                "visits": 1646,
+                "mean_reward": 0.7202308626974484
+              }
+            ],
+            "elapsed_ms": 458932.11499997415,
+            "selected_move": 6,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 5,
+          "elapsed_ms": 1004.6671000309289,
+          "search": {
+            "simulations": 2172,
+            "nodes_expanded": 1970,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 100,
+                "mean_reward": 0.16
+              },
+              {
+                "move": 2,
+                "visits": 177,
+                "mean_reward": 0.2598870056497175
+              },
+              {
+                "move": 4,
+                "visits": 177,
+                "mean_reward": 0.2598870056497175
+              },
+              {
+                "move": 5,
+                "visits": 1069,
+                "mean_reward": 0.4368568755846586
+              },
+              {
+                "move": 6,
+                "visits": 649,
+                "mean_reward": 0.40061633281972264
+              }
+            ],
+            "elapsed_ms": 1004.5746999676339,
+            "selected_move": 5,
+            "timed_out": true
+          },
+          "tactical_calls": 7280,
+          "tactical_ms": 700.7908
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 6,
+          "elapsed_ms": 1000.0577999744564,
+          "search": {
+            "simulations": 9982,
+            "nodes_expanded": 4371,
+            "max_tree_depth": 13,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 544,
+                "mean_reward": 0.6222426470588235
+              },
+              {
+                "move": 2,
+                "visits": 527,
+                "mean_reward": 0.618595825426945
+              },
+              {
+                "move": 4,
+                "visits": 271,
+                "mean_reward": 0.5498154981549815
+              },
+              {
+                "move": 5,
+                "visits": 645,
+                "mean_reward": 0.6364341085271318
+              },
+              {
+                "move": 6,
+                "visits": 7995,
+                "mean_reward": 0.8536585365853658
+              }
+            ],
+            "elapsed_ms": 1000.0423000310548,
+            "selected_move": 6,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 5,
+          "elapsed_ms": 1000.0620000064373,
+          "search": {
+            "simulations": 8937,
+            "nodes_expanded": 2664,
+            "max_tree_depth": 12,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 440,
+                "mean_reward": 0.029545454545454545
+              },
+              {
+                "move": 2,
+                "visits": 699,
+                "mean_reward": 0.0715307582260372
+              },
+              {
+                "move": 4,
+                "visits": 693,
+                "mean_reward": 0.0707070707070707
+              },
+              {
+                "move": 5,
+                "visits": 6360,
+                "mean_reward": 0.17940251572327043
+              },
+              {
+                "move": 6,
+                "visits": 745,
+                "mean_reward": 0.07651006711409396
+              }
+            ],
+            "elapsed_ms": 1000.0476000132039,
+            "selected_move": 5,
+            "timed_out": true
+          },
+          "tactical_calls": 3981,
+          "tactical_ms": 441.8704
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 6,
+          "elapsed_ms": 1000.1231000060216,
+          "search": {
+            "simulations": 21866,
+            "nodes_expanded": 2389,
+            "max_tree_depth": 11,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 184,
+                "mean_reward": 0.5543478260869565
+              },
+              {
+                "move": 2,
+                "visits": 97,
+                "mean_reward": 0.4484536082474227
+              },
+              {
+                "move": 4,
+                "visits": 74,
+                "mean_reward": 0.3918918918918919
+              },
+              {
+                "move": 5,
+                "visits": 93,
+                "mean_reward": 0.44086021505376344
+              },
+              {
+                "move": 6,
+                "visits": 21418,
+                "mean_reward": 0.9403772527780372
+              }
+            ],
+            "elapsed_ms": 1000.1040000352077,
+            "selected_move": 6,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 6,
+          "elapsed_ms": 1000.0727000297047,
+          "search": {
+            "simulations": 26702,
+            "nodes_expanded": 1830,
+            "max_tree_depth": 10,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 3506,
+                "mean_reward": 0.030519110096976613
+              },
+              {
+                "move": 2,
+                "visits": 3477,
+                "mean_reward": 0.030198446937014668
+              },
+              {
+                "move": 4,
+                "visits": 3418,
+                "mean_reward": 0.02954944411936805
+              },
+              {
+                "move": 5,
+                "visits": 2984,
+                "mean_reward": 0.024128686327077747
+              },
+              {
+                "move": 6,
+                "visits": 13317,
+                "mean_reward": 0.06765788090410753
+              }
+            ],
+            "elapsed_ms": 1000.0544000067748,
+            "selected_move": 6,
+            "timed_out": true
+          },
+          "tactical_calls": 2217,
+          "tactical_ms": 164.6409
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 6,
+          "elapsed_ms": 1000.0688000000082,
+          "search": {
+            "simulations": 26286,
+            "nodes_expanded": 1404,
+            "max_tree_depth": 9,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 117,
+                "mean_reward": 0.5470085470085471
+              },
+              {
+                "move": 2,
+                "visits": 40,
+                "mean_reward": 0.275
+              },
+              {
+                "move": 4,
+                "visits": 66,
+                "mean_reward": 0.42424242424242425
+              },
+              {
+                "move": 5,
+                "visits": 37,
+                "mean_reward": 0.24324324324324326
+              },
+              {
+                "move": 6,
+                "visits": 26026,
+                "mean_reward": 0.9629601168062707
+              }
+            ],
+            "elapsed_ms": 1000.0506000360474,
+            "selected_move": 6,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 2,
+          "elapsed_ms": 1011.2431999878027,
+          "search": {
+            "simulations": 11303,
+            "nodes_expanded": 916,
+            "max_tree_depth": 8,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 1953,
+                "mean_reward": 0.05632360471070148
+              },
+              {
+                "move": 2,
+                "visits": 2669,
+                "mean_reward": 0.0704383664293743
+              },
+              {
+                "move": 4,
+                "visits": 2552,
+                "mean_reward": 0.06857366771159874
+              },
+              {
+                "move": 5,
+                "visits": 1523,
+                "mean_reward": 0.04333552199606041
+              },
+              {
+                "move": 6,
+                "visits": 2606,
+                "mean_reward": 0.06945510360706063
+              }
+            ],
+            "elapsed_ms": 1011.2177999690175,
+            "selected_move": 2,
+            "timed_out": true
+          },
+          "tactical_calls": 955,
+          "tactical_ms": 332.3967
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 6,
+          "elapsed_ms": 1000.1011000131257,
+          "search": {
+            "simulations": 19236,
+            "nodes_expanded": 260,
+            "max_tree_depth": 7,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 738,
+                "mean_reward": 0.8712737127371274
+              },
+              {
+                "move": 4,
+                "visits": 9192,
+                "mean_reward": 0.9892297650130548
+              },
+              {
+                "move": 5,
+                "visits": 34,
+                "mean_reward": 0.2647058823529412
+              },
+              {
+                "move": 6,
+                "visits": 9272,
+                "mean_reward": 0.9894305435720449
+              }
+            ],
+            "elapsed_ms": 1000.0810999772511,
+            "selected_move": 6,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        },
+        {
+          "player": "first",
+          "agent": "tactical",
+          "column": 5,
+          "elapsed_ms": 1000.135499984026,
+          "search": {
+            "simulations": 50906,
+            "nodes_expanded": 57,
+            "max_tree_depth": 6,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 16952,
+                "mean_reward": 0.0024775837659273244
+              },
+              {
+                "move": 4,
+                "visits": 16903,
+                "mean_reward": 0.0024256049222031594
+              },
+              {
+                "move": 5,
+                "visits": 17051,
+                "mean_reward": 0.002580493812679608
+              }
+            ],
+            "elapsed_ms": 1000.1177999656647,
+            "selected_move": 5,
+            "timed_out": true
+          },
+          "tactical_calls": 45,
+          "tactical_ms": 1.2106
+        },
+        {
+          "player": "second",
+          "agent": "random",
+          "column": 5,
+          "elapsed_ms": 1000.0676999916323,
+          "search": {
+            "simulations": 143866,
+            "nodes_expanded": 16,
+            "max_tree_depth": 4,
+            "root_children": [
+              {
+                "move": 0,
+                "visits": 39,
+                "mean_reward": 0.23076923076923078
+              },
+              {
+                "move": 4,
+                "visits": 31,
+                "mean_reward": 0.12903225806451613
+              },
+              {
+                "move": 5,
+                "visits": 143796,
+                "mean_reward": 1.0
+              }
+            ],
+            "elapsed_ms": 1000.0471000093967,
+            "selected_move": 5,
+            "timed_out": true
+          },
+          "tactical_calls": 0,
+          "tactical_ms": 0
+        }
+      ],
+      "winner": "second",
+      "winner_agent": "random"
+    }
+  }
+]

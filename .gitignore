@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+*.log
+.DS_Store
+data/raw/
+data/processed/
+
+# Keep experiment data and checkpoints local; permit curated examples.
+/results/*
+!/results/README.md
+!/results/examples/
